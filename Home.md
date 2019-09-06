@@ -1,5 +1,5 @@
 ![CX](../../Images/blob/master/headers/cx.png?raw=true)
-[**HOME**](./) » [**CX LIBRARIES**](./#cx-libraries) » **CXSL**
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » **CXSL**
 
 # CXSL
 This Library contains different packages for general utilities in CX.
