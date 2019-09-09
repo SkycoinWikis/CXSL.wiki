@@ -18,7 +18,7 @@ import "const"
 |f64 Name|f32 Name|Value|
 |:--|:--|:--:|
 |const.M_PI|const.M_PI_F|<a><img src="https://latex.codecogs.com/gif.latex?\pi" title="3.14159265358979323846D" /></a>|
-|const.M_PI_2|const.M_PI_2|_F<a><img src="https://latex.codecogs.com/gif.latex?\frac{\pi&space;}{2}" title="1.57079632679489661923D" /></a>|
+|const.M_PI_2|const.M_PI_2_F|<a><img src="https://latex.codecogs.com/gif.latex?\frac{\pi&space;}{2}" title="1.57079632679489661923D" /></a>|
 |const.M_PI_4|const.M_PI_4_F|<a><img src="https://latex.codecogs.com/gif.latex?\frac{\pi&space;}{4}" title="0.785398163397448309616D" /></a>|
 |const.M_1_PI|const.M_1_PI_F|<a><img src="https://latex.codecogs.com/gif.latex?\frac{1}{\pi}" title="0.318309886183790671538D" /></a>|
 |const.M_2_PI|const.M_2_PI_F|<a><img src="https://latex.codecogs.com/gif.latex?\frac{2}{\pi}" title="0.636619772367581343076D" /></a>|
