@@ -1,8 +1,5 @@
 [**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » **CXSL**
 ***
-
-**Changelog**
-***
 **Packages**\
 const\
 exp\
