@@ -12,7 +12,6 @@ import "const"
 * [`f64` + `f32` constants](#f64--f32-constants)
 * [`i32` constants](#i32-constants)
 * [`i64` constants](#i64-constants)
-* [`f32` constants](#f32-constants)
 
 ## `f64` + `f32` constants
 
