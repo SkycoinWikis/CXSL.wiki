@@ -1,4 +1,4 @@
-![CX](../../Images/blob/master/headers/cx.png?raw=true)
+![CXSL](../../Images/blob/master/headers/cxsl.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » **CXSL**
 
 # CXSL
