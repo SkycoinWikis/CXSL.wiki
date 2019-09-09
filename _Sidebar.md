@@ -2,7 +2,7 @@
 ***
 **Packages**\
 [const](./const)\
-exp\
+[exp](./exp)\
 rand\
 [string](./string)
 ***
