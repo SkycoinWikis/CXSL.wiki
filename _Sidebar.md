@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » **CXSL**
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXSL**](./)
 ***
 **Packages**\
 [const](./const)\
