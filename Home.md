@@ -10,7 +10,7 @@ This Library contains different packages for general utilities in CX.
 
 |Name|Purpose|
 |:--|:--|
-|const|mathematical constants|
+|[const](./const)|mathematical constants|
 |exp|exponential functions|
 |rand|random number generation functions|
 |[string](./cxsl-string)|manipulate strings|
