@@ -12,7 +12,7 @@ This Library contains different packages for general utilities in CX.
 |:--|:--|
 |[const](./const)|mathematical constants|
 |[exp](./exp)|exponential functions|
-|rand|random number generation functions|
+|[rand](./rand)|random number generation functions|
 |[string](./cxsl-string)|manipulate strings|
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
