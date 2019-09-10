@@ -5,7 +5,7 @@
 
 # random package
 
-To use the string-functions you first have to import it:
+To use the random-functions you first have to import it:
 ```go
 import "random"
 ```
