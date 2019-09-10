@@ -141,7 +141,7 @@ string_parts_array = string.strsplit(parent_string, argument_string)
 ## string.strjoin
 With this function you can join an array of strings into one string glued with the glue_string
 ```go
-string.strjoin(string_parts_array []str, argument_string str)(string_parts []str)
+string.strjoin(string_parts_array []str, glue_string str)(string_parts []str)
 ```
 <details>
 <summary>Example</summary>
