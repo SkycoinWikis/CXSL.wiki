@@ -20,7 +20,7 @@ import "string"
 ## string.strsub
 With this function you can extract a substring from a given string 
 ```go
-string.strsub(parent_string str, start_index_to_extract i32, end_index_to_extract i32)(sub_string str)
+string.strsub(parent_string str, start_index i32, end_index i32)(sub_string str)
 ```
 <details>
 <summary>Example</summary>
@@ -29,12 +29,12 @@ string.strsub(parent_string str, start_index_to_extract i32, end_index_to_extrac
 //string.strsub
 ////input
 var parent_string str = "teststring"
-var start_index_to_extract i32 = 2
-var end_index_to_extract i32 = 5
+var start_index i32 = 2
+var end_index i32 = 5
 ////output
 var sub_string str
 ////function call
-sub_string = string.strsub(parent_string, start_index_to_extract, end_index_to_extract)
+sub_string = string.strsub(parent_string, start_index, end_index)
 ```
 </details>
 
