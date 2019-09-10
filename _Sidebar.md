@@ -3,7 +3,7 @@
 **Packages**\
 [const](./const)\
 [exp](./exp)\
-rand\
+[rand](./rand)\
 [string](./string)
 ***
 [**Social Networks**](./#social-networks)
