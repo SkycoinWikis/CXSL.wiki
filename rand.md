@@ -9,7 +9,7 @@ To use the random-functions you first have to import it:
 ```go
 import "random"
 ```
-Then you have to make a random.Random variable inside your main and feed it with a type i64 seed.
+Then you have to make a **random.Random** variable inside your main and feed it with a type i64 seed.
 
 ```go
 var r random.Random
