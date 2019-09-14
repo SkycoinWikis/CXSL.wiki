@@ -1,7 +1,7 @@
 ![CX](../../Images/blob/master/headers/cx.png?raw=true)
 [**HOME**](../../SkycoinProject/Wiki) » [**CX**](../../CX/Wiki) » [**CXSL**](./) » **RANDOM PACKAGE**
 
-> The library has a bug at the moment, that will be fixed soon.
+> The package has a bug at the moment, that will be fixed soon.
 
 # random package
 
