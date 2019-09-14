@@ -13,7 +13,10 @@ Then you have to make a **random.Random** variable inside your main and feed it 
 
 ```go
 var r random.Random
-r = random.random(time.UnixNano())
+var seed i64
+
+seed = time.UnixNano()
+r = random.random(seed)
 ```
 To get then a random number you have to call one of the following functions:
 
