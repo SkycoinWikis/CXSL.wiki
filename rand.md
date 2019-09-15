@@ -54,7 +54,7 @@ With this function you get a random f32-type number.
 ```go
 random.frand()(random_number f32)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
