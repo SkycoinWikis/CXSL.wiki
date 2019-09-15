@@ -39,6 +39,7 @@ random.drand()(random_number f64)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.drand
 ////output
@@ -55,6 +56,7 @@ random.frand()(random_number f32)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.frand
 ////output
@@ -71,6 +73,7 @@ random.drand()(random_number i32)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.irand
 ////output
@@ -87,6 +90,7 @@ random.lrand()(random_number i64)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.lrand
 ////output
@@ -103,6 +107,7 @@ random.drange(from f64, upto f64)(random_number f64)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.drange
 ////input
@@ -122,6 +127,7 @@ random.frange(from f32, upto f32)(random_number f32)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.frange
 ////input
@@ -141,6 +147,7 @@ random.irange(from i32, upto i32)(random_number i32)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.irange
 ////input
@@ -160,6 +167,7 @@ random.irange(from i64, upto i64)(random_number i64)
 ```
 <details
 <summary>Example</summary>
+
 ```go
 //random.irange
 ////input
