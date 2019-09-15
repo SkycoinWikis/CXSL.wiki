@@ -37,7 +37,7 @@ With this function you get a random f64-type number.
 ```go
 random.drand()(random_number f64)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
@@ -71,7 +71,7 @@ With this function you get a random i32-type number.
 ```go
 random.drand()(random_number i32)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
@@ -88,7 +88,7 @@ With this function you get a random i64-type number.
 ```go
 random.lrand()(random_number i64)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
@@ -105,7 +105,7 @@ With this function you get a random f64-type number in the given range.
 ```go
 random.drange(from f64, upto f64)(random_number f64)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
@@ -125,7 +125,7 @@ With this function you get a random f32-type number in the given range.
 ```go
 random.frange(from f32, upto f32)(random_number f32)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
@@ -145,7 +145,7 @@ With this function you get a random i32-type number in the given range.
 ```go
 random.irange(from i32, upto i32)(random_number i32)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
@@ -165,7 +165,7 @@ With this function you get a random i64-type number in the given range.
 ```go
 random.irange(from i64, upto i64)(random_number i64)
 ```
-<details
+<details>
 <summary>Example</summary>
 
 ```go
